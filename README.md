@@ -88,7 +88,7 @@ SERVICE_ACCOUNT_FILE=credentials/service_account.json
 python main.py
 
 📊 Resultado Final
-
+Relatório : https://app.powerbi.com/view?r=eyJrIjoiMjY1NGMyZjctMzhhYS00NTNkLWIyNzYtMGZjNWM5ZGVlNDIxIiwidCI6IjI1M2FjZTc1LTJjNzMtNDA1My1hODg5LTliNDZiYTBiMWRhZiJ9
 - DRE unificada
 - Análises Vertical e Horizontal automaticamente
 - KPIs como EBITDA, Receita Bruta e Resultado Operacional
