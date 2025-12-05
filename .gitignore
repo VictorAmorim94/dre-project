@@ -1,0 +1,47 @@
+# --- PYTHON ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+*.env
+
+# --- VENV ---
+venv/
+.venv/
+
+# --- BIGQUERY / GOOGLE CLOUD ---
+# Arquivo de credenciais
+credentials/
+
+# --- IDEs ---
+.vscode/
+.idea/
+
+# --- LOGS ---
+*.log
+
+# --- CACHE ---
+*.cache
+.cache/
+.pytest_cache/
+
+# --- JUPYTER ---
+.ipynb_checkpoints/
+
+# --- POWER BI ---
+*.pbix
+*.pbit
+
+# --- SISTEMA ---
+.DS_Store
+Thumbs.db
+
+# --- OUTPUTS ---
+/data/*.pdf
+exports/
+icones/
+artigo/
+painel/
+
